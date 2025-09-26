@@ -1,0 +1,11 @@
+# Maven
+.m2/
+target/
+
+# IDEs
+.idea/
+.vscode/
+
+# Logs e arquivos temporários
+*.log
+*.tmp
